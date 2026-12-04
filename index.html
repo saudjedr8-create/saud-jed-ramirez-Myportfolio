@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="en" data-theme="blue-white">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fafc">
+  <meta name="description" content="Saud Jed P. Ramirez is a 2nd-Year BSIT student at Holy Cross of Davao College in Davao City, Philippines.">
+  <title>Saud Jed P. Ramirez — 2nd-Year BSIT Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #f8fafc;
+      --surface: #ffffff;
+      --surface-raised: #ffffff;
+      --surface-soft: #eff4fb;
+      --text: #172033;
+      --muted: #526178;
+      --subtle: #334c6a;
+      --line: #dce4ef;
+      --brand: #1d4ed8;
+      --brand-deep: #1e3a8a;
+      --brand-soft: #e7efff;
+      --accent: #56a8dd;
+      --cta: #1d4ed8;
+      --cta-ink: #ffffff;
+      --focus: #1463d9;
+      --shadow: 0 18px 50px rgba(30, 58, 138, .09);
+      --header-bg: rgba(248, 250, 252, .9);
+      --radius: 14px;
+      --max: 1160px;
+      font-family: "DM Sans", sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    :root[data-theme="blue-champagne"] {
+      color-scheme: light;
+      --page: #faf7f2;
+      --surface: #fffdf9;
+      --surface-raised: #fffdf9;
+      --surface-soft: #f5efe6;
+      --text: #202a35;
+      --muted: #4a5967;
+      --subtle: #5f6b76;
+      --line: #e6ddd1;
+      --brand: #2b5b84;
+      --brand-deep: #1e40af;
+      --brand-soft: #e9eff3;
+      --accent: #d8b98a;
+      --cta: #2b5b84;
+      --cta-ink: #ffffff;
+      --focus: #1e40af;
+      --shadow: 0 18px 50px rgba(73, 68, 55, .1);
+      --header-bg: rgba(250, 247, 242, .92);
+    }
+
+    :root[data-theme="blue-coral"] {
+      color-scheme: light;
+      --page: #f8f8f7;
+      --surface: #ffffff;
+      --surface-raised: #ffffff;
+      --surface-soft: #f1f2f2;
+      --text: #171b23;
+      --muted: #4d5663;
+      --subtle: #65707c;
+      --line: #e0e3e5;
+      --brand: #1e3a8a;
+      --brand-deep: #1e3a8a;
+      --brand-soft: #e8edf7;
+      --accent: #e05a47;
+      --cta: #ea580c;
+      --cta-ink: #111318;
+      --focus: #1d4ed8;
+      --shadow: 0 18px 50px rgba(30, 58, 138, .09);
+      --header-bg: rgba(248, 248, 247, .92);
+    }
+
+    :root[data-theme="blue-charcoal"] {
+      color-scheme: dark;
+      --page: #12151c;
+      --surface: #1a1f29;
+      --surface-raised: #202631;
+      --surface-soft: #1e2430;
+      --text: #f1f5f9;
+      --muted: #c1cad6;
+      --subtle: #a4b0c0;
+      --line: #343c49;
+      --brand: #38bdf8;
+      --brand-deep: #7dd3fc;
+      --brand-soft: #202e3c;
+      --accent: #3b82f6;
+      --cta: #38bdf8;
+      --cta-ink: #12151c;
+      --focus: #7dd3fc;
+      --shadow: 0 18px 50px rgba(0, 0, 0, .28);
+      --header-bg: rgba(18, 21, 28, .9);
+    }
+
+    :root[data-theme="blue-pastel"] {
+      color-scheme: light;
+      --page: #f8f9fb;
+      --surface: #ffffff;
+      --surface-raised: #ffffff;
+      --surface-soft: #e3efea;
+      --text: #202536;
+      --muted: #515c70;
+      --subtle: #5d687a;
+      --line: #e2e3ec;
+      --brand: #4058b5;
+      --brand-deep: #344a9b;
+      --brand-soft: #e9e4f5;
+      --accent: #f9e6df;
+      --cta: #5b7cfa;
+      --cta-ink: #101827;
+      --focus: #4058b5;
+      --shadow: 0 18px 50px rgba(64, 88, 181, .09);
+      --header-bg: rgba(248, 249, 251, .92);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--text);
+      font-size: 15px;
+      line-height: 1.65;
+      transition: background-color .25s ease, color .25s ease;
+    }
+    body, button, input, textarea { font-family: "DM Sans", sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    button { color: inherit; }
+    img { display: block; max-width: 100%; }
+    ::selection { background: var(--brand); color: var(--cta-ink); }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .skip-link {
+      position: fixed; z-index: 20; top: 10px; left: 10px; padding: 10px 14px;
+      color: var(--cta-ink); background: var(--cta); border-radius: 6px;
+      transform: translateY(-160%); transition: transform .18s ease;
+    }
+    .skip-link:focus { transform: translateY(0); }
+    .container { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 9px; color: var(--brand);
+      font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+    }
+    .eyebrow::before { width: 20px; height: 2px; content: ""; background: var(--accent); }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { font-family: "Space Grotesk", sans-serif; letter-spacing: 0; }
+    .section { padding-block: 104px; }
+    .section-heading { max-width: 660px; margin-bottom: 38px; }
+    .section-heading h2 { margin: 12px 0 10px; font-size: 42px; line-height: 1.12; }
+    .section-heading p { max-width: 570px; margin-bottom: 0; color: var(--muted); font-size: 16px; }
+
+    .site-header {
+      position: sticky; z-index: 10; top: 0; border-bottom: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+      background: var(--header-bg); backdrop-filter: blur(16px);
+    }
+    .header-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .identity { display: inline-flex; align-items: center; gap: 11px; flex: 0 0 auto; }
+    .monogram {
+      display: grid; width: 38px; aspect-ratio: 1; place-items: center; border-radius: 11px;
+      background: var(--brand); color: var(--cta-ink); font-family: "Space Grotesk", sans-serif;
+      font-size: 13px; font-weight: 700;
+    }
+    .identity-name { font-family: "Space Grotesk", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.2; }
+    .identity-role { display: block; margin-top: 3px; color: var(--subtle); font-size: 11px; font-weight: 500; }
+    .nav-links { display: flex; align-items: center; gap: 27px; }
+    .nav-links a { color: var(--muted); font-size: 13px; font-weight: 600; transition: color .18s ease; }
+    .nav-links a:hover, .nav-links a[aria-current="location"] { color: var(--brand); }
+    .header-tools { display: flex; align-items: center; gap: 10px; }
+    .palette { position: relative; }
+    .palette summary, .mobile-nav summary {
+      list-style: none; cursor: pointer;
+    }
+    .palette summary::-webkit-details-marker, .mobile-nav summary::-webkit-details-marker { display: none; }
+    .palette-trigger {
+      min-height: 40px; display: flex; align-items: center; gap: 9px; padding: 0 11px;
+      border: 1px solid var(--line); border-radius: 8px; background: var(--surface);
+      color: var(--text); font-size: 12px; font-weight: 700; white-space: nowrap;
+    }
+    .palette-dots { display: flex; gap: 3px; }
+    .palette-dots i, .swatches i { width: 10px; height: 10px; display: block; border-radius: 50%; border: 1px solid rgba(0,0,0,.08); }
+    .palette-dots i:nth-child(1) { background: var(--brand); }
+    .palette-dots i:nth-child(2) { background: var(--accent); }
+    .palette-dots i:nth-child(3) { background: var(--surface-soft); }
+    .palette-caret { color: var(--subtle); font-size: 11px; }
+    .palette-menu {
+      position: absolute; z-index: 11; top: calc(100% + 10px); right: 0; width: 292px; padding: 8px;
+      border: 1px solid var(--line); border-radius: 11px; background: var(--surface-raised); box-shadow: var(--shadow);
+    }
+    .palette-option {
+      width: 100%; display: grid; grid-template-columns: 39px 1fr 16px; align-items: center; gap: 10px;
+      padding: 10px; border: 0; border-radius: 7px; background: transparent; text-align: left; cursor: pointer;
+    }
+    .palette-option:hover, .palette-option[aria-checked="true"] { background: var(--surface-soft); }
+    .swatches { display: flex; align-items: center; gap: 3px; }
+    .swatches i { width: 14px; height: 14px; }
+    .palette-copy { display: grid; gap: 1px; }
+    .palette-copy strong { font-size: 12px; }
+    .palette-copy small { color: var(--subtle); font-size: 10px; }
+    .checkmark { color: var(--brand); font-size: 14px; }
+    .mobile-nav { display: none; position: relative; }
+
+    .hero { padding-block: 80px 93px; overflow: hidden; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(390px, .95fr); align-items: center; gap: 68px; }
+    .availability {
+      display: inline-flex; align-items: center; gap: 9px; margin-bottom: 26px; padding: 7px 12px;
+      border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--muted);
+      font-size: 11px; font-weight: 700; letter-spacing: .035em;
+    }
+    .availability-dot { width: 8px; height: 8px; border-radius: 50%; background: #198754; box-shadow: 0 0 0 3px color-mix(in srgb, #198754 16%, transparent); }
+    .hero h1 { max-width: 650px; margin: 0 0 20px; font-size: 62px; line-height: .99; font-weight: 600; }
+    .hero h1 span { color: var(--brand); }
+    .hero-copy { max-width: 555px; margin-bottom: 27px; color: var(--muted); font-size: 17px; line-height: 1.8; }
+    .hero-copy strong { color: var(--text); font-weight: 600; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 11px; }
+    .button {
+      min-height: 46px; display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      padding: 0 17px; border: 1px solid transparent; border-radius: 7px; cursor: pointer;
+      font-size: 13px; font-weight: 700; transition: transform .18s ease, box-shadow .18s ease, background-color .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { background: var(--cta); color: var(--cta-ink); }
+    .button-primary:hover { box-shadow: 0 8px 18px color-mix(in srgb, var(--cta) 24%, transparent); }
+    .button-secondary { border-color: var(--line); background: var(--surface); color: var(--text); }
+    .button-secondary:hover { border-color: var(--brand); color: var(--brand); }
+    .text-arrow { font-size: 15px; line-height: 1; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 21px; margin-top: 29px; color: var(--subtle); font-size: 11px; font-weight: 600; }
+    .hero-meta span { display: inline-flex; align-items: center; gap: 7px; }
+    .meta-mark { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+    .hero-art { position: relative; min-height: 430px; }
+    .hero-photo {
+      position: absolute; inset: 20px 14px 35px 52px; overflow: hidden;
+      border: 1px solid color-mix(in srgb, var(--brand) 35%, var(--surface)); border-radius: 20px;
+      background: var(--surface-soft); box-shadow: var(--shadow); transform: rotate(1.5deg);
+    }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 72% center; filter: saturate(.9); }
+    .photo-shade { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 53%, rgba(12, 19, 30, .68)); }
+    .photo-caption { position: absolute; right: 22px; bottom: 20px; left: 22px; color: #fff; }
+    .photo-caption small { display: block; margin-bottom: 3px; color: rgba(255,255,255,.82); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+    .photo-caption strong { font-family: "Space Grotesk", sans-serif; font-size: 20px; }
+    .floating-note {
+      position: absolute; z-index: 1; display: flex; align-items: center; gap: 11px; padding: 13px 15px;
+      border: 1px solid var(--line); border-radius: 9px; background: var(--surface-raised); box-shadow: var(--shadow);
+    }
+    .note-top { top: 0; left: 0; }
+    .note-bottom { right: 0; bottom: 8px; }
+    .note-icon { display: grid; width: 32px; height: 32px; place-items: center; border-radius: 8px; background: var(--brand-soft); color: var(--brand); font-family: "Space Grotesk", sans-serif; font-size: 12px; font-weight: 700; }
+    .floating-note strong { display: block; font-size: 11px; line-height: 1.3; }
+    .floating-note small { display: block; margin-top: 3px; color: var(--subtle); font-size: 10px; }
+
+    .projects-section { background: var(--surface-soft); }
+    .section-topline { display: flex; align-items: end; justify-content: space-between; gap: 22px; }
+    .filter-list { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 38px; }
+    .filter-button {
+      min-height: 34px; padding: 0 12px; border: 1px solid var(--line); border-radius: 6px;
+      background: var(--surface); color: var(--muted); cursor: pointer; font-size: 11px; font-weight: 700;
+      transition: color .18s ease, border-color .18s ease, background-color .18s ease;
+    }
+    .filter-button:hover, .filter-button[aria-pressed="true"] { border-color: var(--brand); background: var(--brand); color: var(--cta-ink); }
+    .project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 19px; }
+    .project-card {
+      min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius);
+      background: var(--surface-raised); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+    }
+    .project-card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--brand) 35%, var(--line)); box-shadow: var(--shadow); }
+    .project-card[hidden] { display: none; }
+    .project-image { position: relative; aspect-ratio: 1.72; overflow: hidden; background: var(--brand-soft); }
+    .project-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+    .project-card:hover .project-image img { transform: scale(1.035); }
+    .project-kind { position: absolute; top: 12px; left: 12px; padding: 5px 8px; border-radius: 4px; background: var(--surface-raised); color: var(--text); font-size: 9px; font-weight: 700; letter-spacing: .04em; }
+    .project-content { padding: 17px 17px 16px; }
+    .project-title-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+    .project-title-row h3 { margin: 0; font-size: 18px; }
+    .project-year { flex: 0 0 auto; color: var(--subtle); font-size: 10px; font-weight: 600; }
+    .project-content p { min-height: 48px; margin: 8px 0 13px; color: var(--muted); font-size: 12px; line-height: 1.65; }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag { padding: 4px 7px; border-radius: 4px; background: var(--brand-soft); color: var(--brand-deep); font-size: 9px; font-weight: 700; }
+    .project-footer { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 16px; padding-top: 13px; border-top: 1px solid var(--line); }
+    .project-details, .project-link { border: 0; background: none; cursor: pointer; font-size: 11px; font-weight: 700; }
+    .project-details { padding: 2px 0; color: var(--brand); }
+    .project-links { display: flex; gap: 12px; }
+    .project-link { padding: 2px 0; color: var(--muted); }
+    .project-details:hover, .project-link:hover { color: var(--brand); text-decoration: underline; text-underline-offset: 3px; }
+
+    .education-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: 58px; }
+    .education-card { padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+    .education-top { display: flex; justify-content: space-between; gap: 16px; }
+    .school-mark { display: grid; width: 48px; height: 48px; place-items: center; border-radius: 10px; background: var(--brand); color: var(--cta-ink); font-family: "Space Grotesk", sans-serif; font-weight: 700; }
+    .school-date { color: var(--subtle); font-size: 10px; font-weight: 700; }
+    .education-card h3 { margin: 21px 0 5px; font-size: 21px; }
+    .education-card p { margin: 0; color: var(--muted); font-size: 13px; }
+    .education-divider { height: 1px; margin: 20px 0; background: var(--line); }
+    .education-facts { display: grid; gap: 10px; }
+    .education-fact { display: flex; justify-content: space-between; gap: 20px; font-size: 11px; }
+    .education-fact span:first-child { color: var(--subtle); }
+    .education-fact span:last-child { color: var(--text); font-weight: 700; text-align: right; }
+    .skills-column { display: grid; align-content: start; gap: 25px; }
+    .skill-group h3 { margin: 0 0 11px; font-size: 14px; }
+    .skill-pills { display: flex; flex-wrap: wrap; gap: 7px; }
+    .skill-pill { padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); font-size: 11px; font-weight: 600; }
+    .course-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 22px; }
+    .course-item { display: flex; align-items: baseline; gap: 9px; color: var(--muted); font-size: 12px; }
+    .course-item::before { width: 5px; height: 5px; flex: 0 0 5px; border-radius: 50%; background: var(--accent); content: ""; }
+    .club-note { padding: 15px 17px; border-left: 3px solid var(--accent); background: var(--surface-soft); color: var(--muted); font-size: 12px; }
+    .club-note strong { color: var(--text); }
+    .certification-heading { margin: 35px 0 14px; font-size: 19px; }
+    .certification-card {
+      display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 25px;
+      padding: 23px; border: 1px solid color-mix(in srgb, var(--brand) 28%, var(--line));
+      border-radius: var(--radius); background: var(--surface);
+    }
+    .certification-badges { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px; }
+    .certification-badge {
+      padding: 5px 9px; border: 1px solid color-mix(in srgb, var(--brand) 18%, var(--line));
+      border-radius: 999px; background: var(--brand-soft); color: var(--brand);
+      font-size: 10px; font-weight: 700;
+    }
+    .certification-card h4 { margin: 0 0 5px; font-family: "Space Grotesk", sans-serif; font-size: 19px; line-height: 1.3; }
+    .certification-course { margin: 0; color: var(--muted); font-size: 12px; }
+    .certification-details { display: flex; flex-wrap: wrap; gap: 10px 24px; margin: 16px 0 0; }
+    .certification-details div { display: grid; gap: 2px; }
+    .certification-details dt { color: var(--subtle); font-size: 10px; }
+    .certification-details dd { margin: 0; color: var(--text); font-size: 12px; font-weight: 700; }
+    .certification-actions { display: grid; min-width: 154px; gap: 9px; }
+    .certification-actions .button { width: 100%; }
+
+    .about-section { background: var(--surface-soft); }
+    .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 70px; }
+    .about-aside { align-self: start; }
+    .about-portrait {
+      width: clamp(128px, 30vw, 168px); aspect-ratio: 1; margin: 0 0 25px; overflow: hidden;
+      border: 3px solid color-mix(in srgb, var(--brand) 38%, var(--surface));
+      border-radius: 50%; background: var(--surface); box-shadow: var(--shadow);
+    }
+    .about-portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 72% center; }
+    .about-aside h2 { margin: 12px 0 15px; font-size: 44px; line-height: 1.08; }
+    .about-aside p { color: var(--muted); font-size: 14px; }
+    .social-links { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 22px; }
+    .social-link { min-height: 38px; display: inline-flex; align-items: center; gap: 8px; padding: 0 11px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); font-size: 11px; font-weight: 700; transition: border-color .18s ease, color .18s ease; }
+    .social-link:hover { border-color: var(--brand); color: var(--brand); }
+    .social-symbol { color: var(--brand); font-size: 12px; }
+    .contact-panel { padding: 25px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface-raised); }
+    .contact-panel h3 { margin: 0 0 5px; font-size: 20px; }
+    .contact-panel > p { margin-bottom: 21px; color: var(--muted); font-size: 12px; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .field { display: grid; gap: 6px; }
+    .field-wide { grid-column: 1 / -1; }
+    .field label { color: var(--text); font-size: 11px; font-weight: 700; }
+    .field input, .field textarea {
+      width: 100%; min-height: 42px; padding: 10px 11px; border: 1px solid var(--line); border-radius: 6px;
+      background: var(--page); color: var(--text); font-size: 12px; outline: none;
+      transition: border-color .18s ease, box-shadow .18s ease;
+    }
+    .field textarea { min-height: 105px; resize: vertical; }
+    .field input:focus, .field textarea:focus { border-color: var(--focus); box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus) 17%, transparent); }
+    .field input::placeholder, .field textarea::placeholder { color: var(--subtle); opacity: 1; }
+    .contact-submit-row { display: flex; align-items: center; gap: 15px; margin-top: 15px; }
+    .form-status { min-height: 20px; margin: 0; color: var(--muted); font-size: 11px; }
+    .form-status[data-state="success"] { color: #167347; }
+    [data-theme="blue-charcoal"] .form-status[data-state="success"] { color: #70daa8; }
+    .site-footer { padding-block: 21px; border-top: 1px solid var(--line); }
+    .footer-inner { display: flex; justify-content: space-between; gap: 14px; color: var(--subtle); font-size: 10px; }
+    .footer-inner a { color: var(--muted); font-weight: 700; }
+    .footer-inner a:hover { color: var(--brand); }
+
+    dialog {
+      width: min(590px, calc(100% - 28px)); max-height: min(86vh, 760px); padding: 0; overflow: auto;
+      border: 1px solid var(--line); border-radius: 14px; background: var(--surface-raised); color: var(--text); box-shadow: 0 30px 90px rgba(0,0,0,.25);
+    }
+    dialog::backdrop { background: rgba(12, 18, 29, .58); backdrop-filter: blur(3px); }
+    .dialog-inner { padding: 29px; }
+    .dialog-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
+    .dialog-top h2 { margin: 4px 0 10px; font-size: 29px; line-height: 1.15; }
+    .dialog-close { width: 34px; height: 34px; flex: 0 0 auto; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); cursor: pointer; font-size: 18px; line-height: 1; }
+    .dialog-close:hover { border-color: var(--brand); color: var(--brand); }
+    .dialog-kind { color: var(--brand); font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+    .dialog-lead { margin: 0 0 21px; color: var(--muted); font-size: 14px; }
+    .dialog-sections { display: grid; gap: 15px; }
+    .dialog-section h3 { margin: 0 0 4px; font-size: 13px; }
+    .dialog-section p { margin: 0; color: var(--muted); font-size: 12px; }
+    .dialog-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
+    .toast {
+      position: fixed; z-index: 30; right: 20px; bottom: 20px; max-width: min(380px, calc(100vw - 40px));
+      padding: 12px 15px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-raised); color: var(--text); box-shadow: var(--shadow);
+      font-size: 12px; opacity: 0; pointer-events: none; transform: translateY(10px); transition: opacity .2s ease, transform .2s ease;
+    }
+    .toast.is-visible { opacity: 1; transform: translateY(0); }
+    .reveal { opacity: 0; transform: translateY(13px); transition: opacity .55s ease, transform .55s ease; }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+    @media (max-width: 980px) {
+      .nav-links { gap: 15px; }
+      .hero h1 { font-size: 56px; }
+      .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(330px, .88fr); gap: 35px; }
+      .hero-art { min-height: 380px; }
+      .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .education-layout { gap: 35px; }
+      .about-grid { gap: 38px; }
+    }
+    @media (max-width: 860px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+      .hero h1 { font-size: 48px; }
+      .hero-art { width: min(100%, 520px); min-height: 390px; margin-inline: auto; }
+    }
+    @media (max-width: 760px) {
+      html { scroll-padding-top: 76px; }
+      .container { width: min(var(--max), calc(100% - 34px)); }
+      .header-inner { min-height: 67px; gap: 10px; }
+      .nav-links { display: none; }
+      .mobile-nav { display: block; }
+      .mobile-nav-trigger { width: 39px; height: 39px; display: grid; place-content: center; gap: 4px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); }
+      .mobile-nav-trigger i { width: 15px; height: 2px; display: block; background: var(--text); }
+      .mobile-nav-menu { position: absolute; top: calc(100% + 9px); right: 0; width: 190px; padding: 7px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface-raised); box-shadow: var(--shadow); }
+      .mobile-nav-menu a { display: block; padding: 10px; border-radius: 5px; color: var(--muted); font-size: 12px; font-weight: 700; }
+      .mobile-nav-menu a:hover { background: var(--surface-soft); color: var(--brand); }
+      .palette-trigger { min-height: 39px; padding-inline: 9px; }
+      .palette-name { max-width: 104px; overflow: hidden; text-overflow: ellipsis; }
+      .hero { padding-block: 55px 69px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+      .hero h1 { max-width: 600px; font-size: 48px; }
+      .section-heading h2 { font-size: 36px; }
+      .about-aside h2 { font-size: 39px; }
+      .hero-art { width: min(100%, 520px); min-height: 390px; margin-inline: auto; }
+      .hero-photo { inset: 18px 12px 28px 42px; }
+      .section { padding-block: 72px; }
+      .section-topline { display: block; }
+      .filter-list { margin-top: 22px; margin-bottom: 25px; }
+      .education-layout, .about-grid { grid-template-columns: 1fr; gap: 31px; }
+      .about-aside { max-width: 600px; }
+      .certification-card { grid-template-columns: 1fr; gap: 18px; }
+      .certification-actions { display: flex; flex-wrap: wrap; }
+      .certification-actions .button { width: auto; }
+    }
+    @media (max-width: 520px) {
+      .container { width: calc(100% - 30px); }
+      .identity { gap: 8px; }
+      .monogram { width: 34px; border-radius: 9px; }
+      .identity-name { font-size: 13px; }
+      .identity-role { font-size: 10px; }
+      .header-tools { gap: 7px; }
+      .palette-trigger { gap: 6px; padding-inline: 8px; }
+      .palette-dots i { width: 8px; height: 8px; }
+      .palette-name { max-width: 86px; font-size: 10px; }
+      .identity-role { display: none; }
+      .palette-name { max-width: 55px; }
+      .palette-menu { width: min(292px, calc(100vw - 30px)); }
+      .hero { padding-top: 44px; }
+      .availability { margin-bottom: 21px; }
+      .hero h1 { font-size: 40px; }
+      .section-heading h2 { font-size: 31px; }
+      .about-aside h2 { font-size: 34px; }
+      .hero-copy { font-size: 15px; }
+      .hero-art { min-height: 320px; }
+      .hero-photo { inset: 17px 7px 25px 27px; }
+      .note-top { left: -3px; }
+      .note-bottom { right: -3px; }
+      .floating-note { gap: 8px; padding: 10px; }
+      .note-icon { width: 28px; height: 28px; }
+      .floating-note strong { font-size: 10px; }
+      .floating-note small { font-size: 9px; }
+      .project-grid { grid-template-columns: 1fr; gap: 13px; }
+      .project-image { aspect-ratio: 1.9; }
+      .project-content p { min-height: 0; }
+      .filter-list { gap: 6px; }
+      .filter-button { padding-inline: 9px; font-size: 10px; }
+      .course-grid { grid-template-columns: 1fr; }
+      .contact-panel { padding: 18px; }
+      .contact-grid { grid-template-columns: 1fr; gap: 12px; }
+      .field-wide { grid-column: auto; }
+      .contact-submit-row { align-items: flex-start; flex-direction: column; }
+      .footer-inner { flex-direction: column; gap: 4px; }
+      .dialog-inner { padding: 21px; }
+    }
+    @media (max-width: 360px) {
+      .palette-name { display: none; }
+      .hero h1 { font-size: 32px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="identity" href="#home" aria-label="Saud Jed P. Ramirez, home">
+        <span class="monogram" aria-hidden="true">SJPR</span>
+        <span><span class="identity-name">Saud Jed P. Ramirez</span><span class="identity-role">2nd-Year BSIT Student</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#education">Education &amp; Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-tools">
+        <details class="palette" id="palette-menu">
+          <summary class="palette-trigger" aria-label="Choose a color palette">
+            <span class="palette-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="palette-name" id="palette-current">Blue + Crisp White</span>
+            <span class="palette-caret" aria-hidden="true">&#9662;</span>
+          </summary>
+          <div class="palette-menu" role="radiogroup" aria-label="Color palette">
+            <button class="palette-option" type="button" role="radio" aria-checked="true" data-theme-choice="blue-white">
+              <span class="swatches" aria-hidden="true"><i style="background:#1d4ed8"></i><i style="background:#1e3a8a"></i><i style="background:#f8fafc"></i></span>
+              <span class="palette-copy"><strong>Blue + Crisp White</strong><small>Royal blue · clean white</small></span><span class="checkmark" aria-hidden="true"></span>
+            </button>
+            <button class="palette-option" type="button" role="radio" aria-checked="false" data-theme-choice="blue-champagne">
+              <span class="swatches" aria-hidden="true"><i style="background:#2b5b84"></i><i style="background:#f5efe6"></i><i style="background:#faf7f2"></i></span>
+              <span class="palette-copy"><strong>Blue + Warm Beige</strong><small>Cerulean · champagne</small></span><span class="checkmark" aria-hidden="true"></span>
+            </button>
+            <button class="palette-option" type="button" role="radio" aria-checked="false" data-theme-choice="blue-coral">
+              <span class="swatches" aria-hidden="true"><i style="background:#1e3a8a"></i><i style="background:#ea580c"></i><i style="background:#e05a47"></i></span>
+              <span class="palette-copy"><strong>Blue + Warm Coral</strong><small>Rich blue · amber · coral</small></span><span class="checkmark" aria-hidden="true"></span>
+            </button>
+            <button class="palette-option" type="button" role="radio" aria-checked="false" data-theme-choice="blue-charcoal">
+              <span class="swatches" aria-hidden="true"><i style="background:#38bdf8"></i><i style="background:#3b82f6"></i><i style="background:#1e2430"></i></span>
+              <span class="palette-copy"><strong>Blue + Charcoal</strong><small>Electric blue · soft slate</small></span><span class="checkmark" aria-hidden="true"></span>
+            </button>
+            <button class="palette-option" type="button" role="radio" aria-checked="false" data-theme-choice="blue-pastel">
+              <span class="swatches" aria-hidden="true"><i style="background:#5b7cfa"></i><i style="background:#e9e4f5"></i><i style="background:#e3efea"></i></span>
+              <span class="palette-copy"><strong>Blue + Muted Pastels</strong><small>Periwinkle · sage · lilac</small></span><span class="checkmark" aria-hidden="true"></span>
+            </button>
+          </div>
+        </details>
+        <details class="mobile-nav" id="mobile-nav">
+          <summary class="mobile-nav-trigger" aria-label="Open navigation menu"><i></i><i></i></summary>
+          <nav class="mobile-nav-menu" aria-label="Mobile navigation">
+            <a href="#projects">Projects</a><a href="#education">Education &amp; Skills</a><a href="#about">About</a><a href="#contact">Contact</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy-column">
+          <div class="availability"><span class="availability-dot" aria-hidden="true"></span>2nd-Year BSIT Student</div>
+          <h1 id="hero-title">2nd-Year BSIT<br><span>Student</span></h1>
+          <p class="hero-copy">I'm <strong>Saud Jed P. Ramirez</strong>, a 2nd-Year BSIT (Bachelor of Science in Information Technology) student at Holy Cross of Davao College in Davao City, Philippines. I'm building skills in C++ programming, web development, databases, and problem solving.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View projects <span class="text-arrow" aria-hidden="true">&#8594;</span></a>
+            <!-- Replace the resume path with your PDF. Add the file at assets/saud-jed-p-ramirez-resume.pdf. -->
+            <a class="button button-secondary" href="assets/saud-jed-p-ramirez-resume.pdf" download>Download resume <span class="text-arrow" aria-hidden="true">&#8595;</span></a>
+          </div>
+          <div class="hero-meta" aria-label="Student details">
+            <span><i class="meta-mark" aria-hidden="true"></i> 2nd-Year BSIT</span>
+            <span><i class="meta-mark" aria-hidden="true"></i> Holy Cross of Davao College</span>
+            <span><i class="meta-mark" aria-hidden="true"></i> Davao City, Philippines</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Portrait and current focus">
+          <div class="floating-note note-top"><span class="note-icon" aria-hidden="true">01</span><span><strong>Learning by making</strong><small>One project at a time</small></span></div>
+          <div class="hero-photo">
+            <img src="assets/profile.jpg" alt="Saud Jed P. Ramirez - Holy Cross of Davao College" fetchpriority="high">
+            <div class="photo-shade" aria-hidden="true"></div>
+            <div class="photo-caption"><small>Current focus</small><strong>Ideas into impact.</strong></div>
+          </div>
+          <div class="floating-note note-bottom"><span class="note-icon" aria-hidden="true">HC</span><span><strong>Holy Cross of Davao College</strong><small>Davao City, Philippines</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-topline">
+          <div class="section-heading">
+            <span class="eyebrow">Selected work</span>
+            <h2 id="projects-title">Projects with a point of view.</h2>
+            <p>Sample BSIT project placeholders for C++, web development, databases, and problem solving. Replace them with your completed work and project links.</p>
+          </div>
+        </div>
+        <div class="filter-list" role="group" aria-label="Filter projects">
+          <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All projects <span data-count="all">6</span></button>
+          <button class="filter-button" type="button" data-filter="Coursework" aria-pressed="false">Coursework</button>
+          <button class="filter-button" type="button" data-filter="Hackathon" aria-pressed="false">Hackathon</button>
+          <button class="filter-button" type="button" data-filter="Personal" aria-pressed="false">Personal</button>
+        </div>
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">The foundation</span>
+          <h2 id="education-title">Learning, then putting it to work.</h2>
+          <p>I'm a 2nd-Year BSIT student at Holy Cross of Davao College, building practical skills in programming, web development, databases, and problem solving.</p>
+        </div>
+        <div class="education-layout">
+          <article class="education-card">
+            <div class="education-top"><span class="school-mark" aria-hidden="true">HCDC</span><span class="school-date">Davao City, Philippines</span></div>
+            <h3>Holy Cross of Davao College</h3>
+            <p>2nd-Year BSIT Student</p>
+          </article>
+          <div class="skills-column">
+            <div class="skill-group">
+              <h3>Coursework &amp; study areas</h3>
+              <div class="course-grid">
+                <span class="course-item">C++ Programming</span><span class="course-item">Web Development</span>
+                <span class="course-item">Database Fundamentals</span><span class="course-item">Problem Solving</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3>Skills &amp; tools</h3>
+              <div class="skill-pills"><span class="skill-pill">C++</span><span class="skill-pill">HTML &amp; CSS</span><span class="skill-pill">JavaScript</span><span class="skill-pill">SQL</span><span class="skill-pill">Web Development</span><span class="skill-pill">Databases</span><span class="skill-pill">Problem Solving</span><span class="skill-pill">Git &amp; GitHub</span></div>
+            </div>
+            <div class="club-note"><strong>BSIT focus:</strong> Programming fundamentals, web development, database concepts, and practical problem solving.</div>
+          </div>
+        </div>
+        <h3 class="certification-heading">Certifications &amp; achievements</h3>
+        <article class="certification-card" aria-labelledby="cpp-certificate-title">
+          <div>
+            <div class="certification-badges" aria-label="Certificate tags">
+              <span class="certification-badge">C++</span>
+              <span class="certification-badge">CodeChum</span>
+              <span class="certification-badge">CC102</span>
+            </div>
+            <h4 id="cpp-certificate-title">Certificate of Completion — C++ Programming 1</h4>
+            <p class="certification-course">CC102-1D (00992) - Computer Programming 1</p>
+            <dl class="certification-details">
+              <div><dt>Issuer</dt><dd>CodeChum (HCDC)</dd></div>
+              <div><dt>Score</dt><dd>1160 / 1315</dd></div>
+              <div><dt>Date issued</dt><dd>Dec. 18, 2025</dd></div>
+            </dl>
+          </div>
+          <div class="certification-actions">
+            <a class="button button-primary" href="assets/RamirezSaudJed-19950.pdf" download>Download PDF <span class="text-arrow" aria-hidden="true">&#8595;</span></a>
+            <a class="button button-secondary" href="https://hcdc.codechum.com/certificates/21148" target="_blank" rel="noreferrer">Verify online <span class="text-arrow" aria-hidden="true">&#8599;</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-aside">
+          <div class="about-portrait">
+            <img src="assets/profile.jpg" alt="Saud Jed P. Ramirez - Holy Cross of Davao College" loading="lazy">
+          </div>
+          <span class="eyebrow">A little about me</span>
+          <h2 id="about-title">Good work starts with good questions.</h2>
+          <p>I'm Saud Jed P. Ramirez, a 2nd-Year BSIT (Bachelor of Science in Information Technology) student at Holy Cross of Davao College in Davao City, Philippines.</p>
+          <p>I'm developing my skills in C++ programming, web development, databases, and problem solving through my BSIT studies and hands-on practice.</p>
+          <div class="social-links" aria-label="Social links">
+            <!-- Replace these profile URLs and email address with your own. -->
+            <a class="social-link" href="https://github.com/" target="_blank" rel="noreferrer"><span class="social-symbol" aria-hidden="true">GH</span> GitHub <span aria-hidden="true">&#8599;</span></a>
+            <a class="social-link" href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><span class="social-symbol" aria-hidden="true">in</span> LinkedIn <span aria-hidden="true">&#8599;</span></a>
+            <a class="social-link" href="mailto:saud.jed.p.ramirez@example.com"><span class="social-symbol" aria-hidden="true">@</span> Email</a>
+            <button class="social-link" id="copy-email" type="button"><span class="social-symbol" aria-hidden="true">@</span> Copy email</button>
+          </div>
+        </div>
+        <div class="contact-panel" id="contact">
+          <h3>Let's make something matter.</h3>
+          <p>Have an opportunity, a good question, or a project in mind? I'd love to hear from you.</p>
+          <form id="contact-form">
+            <div class="contact-grid">
+              <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Jamie Lee" required minlength="2"></div>
+              <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="jamie@example.com" required></div>
+              <div class="field field-wide"><label for="message">A little about your message</label><textarea id="message" name="message" placeholder="What would you like to talk about?" required minlength="10"></textarea></div>
+            </div>
+            <div class="contact-submit-row">
+              <button class="button button-primary" type="submit">Send a message <span class="text-arrow" aria-hidden="true">&#8594;</span></button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><span>&copy; <span id="year"></span> Saud Jed P. Ramirez. Built with curiosity.</span><a href="#home">Back to top &uarr;</a></div>
+  </footer>
+
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner" id="dialog-content"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // Replace sample names, descriptions, screenshots, and URLs with your own project details.
+    const projects = [
+      {
+        title: "C++ Programming Practice", category: "Coursework", year: "Sample", image: "photo-1434030216411-0b793f4b4173",
+        alt: "Notebook ready for programming practice", description: "Sample console-program exercises for C++ fundamentals and practical problem solving.", tags: ["C++", "Programming Fundamentals", "Problem Solving"],
+        problem: "Practice turning a problem statement into clear steps and a working C++ program.",
+        process: "Placeholder: document the algorithm, C++ concepts, test inputs, and improvements used in the solution.",
+        outcome: "Placeholder: add what the program does, a link to the code, and the key lesson from completing it.",
+        demo: "https://example.com", github: "https://github.com/"
+      },
+      {
+        title: "Responsive Student Website", category: "Personal", year: "Sample", image: "photo-1498050108023-c5249f4df085",
+        alt: "Laptop and workspace for a web development project", description: "A sample multi-page site to practice semantic HTML, responsive CSS, and JavaScript interactions.", tags: ["HTML & CSS", "JavaScript", "Responsive Design"],
+        problem: "Create a clear website layout that remains easy to use on both mobile and desktop screens.",
+        process: "Placeholder: describe the page structure, responsive layout choices, accessibility checks, and interactive features.",
+        outcome: "Placeholder: add a live link, screenshots, and a summary of what you learned about web development.",
+        demo: "https://example.com", github: "https://github.com/"
+      },
+      {
+        title: "Student Records Database", category: "Coursework", year: "Sample", image: "photo-1460925895917-afdab827c52f",
+        alt: "A laptop displaying a data dashboard", description: "A sample database project for organizing student records and practicing queries.", tags: ["SQL", "Database Fundamentals", "Data Modeling"],
+        problem: "Plan a simple way to store and retrieve student records without duplicating important information.",
+        process: "Placeholder: outline the tables, relationships, sample records, and SQL queries used in the database.",
+        outcome: "Placeholder: add the schema, example queries, and a note on how the database design could be improved.",
+        demo: "https://example.com", github: "https://github.com/"
+      },
+      {
+        title: "Simple Inventory Tracker", category: "Coursework", year: "Sample", image: "photo-1542838132-92c53300491e",
+        alt: "Items arranged for a sample inventory tracking project", description: "A sample CRUD application for recording items, quantities, and updates in a database.", tags: ["Databases", "SQL", "CRUD"],
+        problem: "Track item details and quantities in a consistent way that makes updates and lookups straightforward.",
+        process: "Placeholder: describe the data fields, create/read/update/delete operations, and validation rules.",
+        outcome: "Placeholder: add a demo, database details, and examples showing how inventory records are managed.",
+        demo: "https://example.com", github: "https://github.com/"
+      },
+      {
+        title: "Problem-Solving Exercise Log", category: "Personal", year: "Sample", image: "photo-1434030216411-0b793f4b4173",
+        alt: "Notebook for tracking programming exercises", description: "A sample log for recording programming challenges, solution approaches, and lessons learned.", tags: ["C++", "Logic", "Problem Solving"],
+        problem: "Keep practice problems and solution ideas organized so patterns and areas to review are easier to spot.",
+        process: "Placeholder: describe how exercises are categorized, solutions are recorded, and mistakes are reviewed.",
+        outcome: "Placeholder: add examples of completed exercises and reflections on the approaches that worked.",
+        demo: "https://example.com", github: "https://github.com/"
+      },
+      {
+        title: "Campus Help Desk Ticket App", category: "Hackathon", year: "Sample", image: "photo-1498050108023-c5249f4df085",
+        alt: "Laptop representing a sample campus IT support app", description: "A sample web app concept for submitting and tracking campus IT support requests.", tags: ["Web Development", "Forms", "Database Basics"],
+        problem: "Give users a straightforward way to describe a technical issue and check its request status.",
+        process: "Placeholder: outline the form fields, ticket data model, status flow, and responsive interface.",
+        outcome: "Placeholder: add the finished interface, explain how ticket records are stored, and link to the project.",
+        demo: "https://example.com", github: "https://github.com/"
+      }
+    ];
+
+    const paletteNames = {
+      "blue-white": "Blue + Crisp White",
+      "blue-champagne": "Blue + Warm Beige",
+      "blue-coral": "Blue + Warm Coral",
+      "blue-charcoal": "Blue + Charcoal",
+      "blue-pastel": "Blue + Muted Pastels"
+    };
+    const root = document.documentElement;
+    const paletteDetails = document.getElementById("palette-menu");
+    const paletteCurrent = document.getElementById("palette-current");
+    const themeButtons = [...document.querySelectorAll("[data-theme-choice]")];
+    const themeStorageKey = "saud-jed-p-ramirez-portfolio-theme";
+
+    function setTheme(theme, persist = true) {
+      if (!paletteNames[theme]) return;
+      root.dataset.theme = theme;
+      paletteCurrent.textContent = paletteNames[theme];
+      themeButtons.forEach((button) => {
+        const selected = button.dataset.themeChoice === theme;
+        button.setAttribute("aria-checked", String(selected));
+        const mark = button.querySelector(".checkmark");
+        mark.textContent = selected ? "\u2713" : "";
+      });
+      document.querySelector('meta[name="theme-color"]').content = getComputedStyle(root).getPropertyValue("--page").trim();
+      if (persist) {
+        try { localStorage.setItem(themeStorageKey, theme); } catch { /* Storage can be unavailable in private browsing. */ }
+      }
+    }
+
+    try {
+      const savedTheme = localStorage.getItem(themeStorageKey);
+      if (savedTheme && paletteNames[savedTheme]) setTheme(savedTheme, false);
+    } catch { /* Keep the default palette when storage is unavailable. */ }
+
+    themeButtons.forEach((button, index) => {
+      button.addEventListener("click", () => {
+        setTheme(button.dataset.themeChoice);
+        paletteDetails.open = false;
+        paletteDetails.querySelector("summary").focus();
+      });
+      button.addEventListener("keydown", (event) => {
+        if (!["ArrowDown", "ArrowRight", "ArrowUp", "ArrowLeft"].includes(event.key)) return;
+        event.preventDefault();
+        const direction = ["ArrowDown", "ArrowRight"].includes(event.key) ? 1 : -1;
+        themeButtons[(index + direction + themeButtons.length) % themeButtons.length].focus();
+      });
+    });
+
+    function imageUrl(id, width = 720) {
+      return `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=80`;
+    }
+
+    const projectGrid = document.getElementById("project-grid");
+    projectGrid.innerHTML = projects.map((project, index) => `
+      <article class="project-card reveal" data-category="${project.category}">
+        <div class="project-image">
+          <img src="${imageUrl(project.image)}" alt="${project.alt}" loading="lazy"${index > 2 ? ' decoding="async"' : ""}>
+          <span class="project-kind">${project.category}</span>
+        </div>
+        <div class="project-content">
+          <div class="project-title-row"><h3>${project.title}</h3><span class="project-year">${project.year}</span></div>
+          <p>${project.description}</p>
+          <div class="tag-list" aria-label="Skills used">${project.tags.map((tag) => `<span class="tag">${tag}</span>`).join("")}</div>
+          <div class="project-footer">
+            <button class="project-details" type="button" data-project="${index}" aria-label="Read the case study for ${project.title}">Case study <span aria-hidden="true">&#8594;</span></button>
+            <span class="project-links"><a class="project-link" href="${project.demo}" target="_blank" rel="noreferrer" aria-label="Live demo of ${project.title} (placeholder link)">Demo &#8599;</a><a class="project-link" href="${project.github}" target="_blank" rel="noreferrer" aria-label="GitHub repository for ${project.title} (placeholder link)">GitHub &#8599;</a></span>
+          </div>
+        </div>
+      </article>`).join("");
+
+    document.querySelectorAll(".filter-button").forEach((button) => {
+      button.addEventListener("click", () => {
+        const filter = button.dataset.filter;
+        document.querySelectorAll(".filter-button").forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+        projectGrid.querySelectorAll(".project-card").forEach((card) => {
+          card.hidden = filter !== "all" && card.dataset.category !== filter;
+        });
+      });
+    });
+
+    const projectDialog = document.getElementById("project-dialog");
+    const dialogContent = document.getElementById("dialog-content");
+    projectGrid.addEventListener("click", (event) => {
+      const button = event.target.closest("[data-project]");
+      if (!button) return;
+      const project = projects[Number(button.dataset.project)];
+      dialogContent.innerHTML = `
+        <div class="dialog-top"><div><span class="dialog-kind">${project.category} &middot; ${project.year}</span><h2 id="dialog-title">${project.title}</h2></div><button class="dialog-close" type="button" aria-label="Close project details">&times;</button></div>
+        <p class="dialog-lead">${project.description}</p>
+        <div class="dialog-sections">
+          <section class="dialog-section"><h3>The problem</h3><p>${project.problem}</p></section>
+          <section class="dialog-section"><h3>The process</h3><p>${project.process}</p></section>
+          <section class="dialog-section"><h3>The outcome</h3><p>${project.outcome}</p></section>
+        </div>
+        <div class="tag-list" style="margin-top:19px">${project.tags.map((tag) => `<span class="tag">${tag}</span>`).join("")}</div>
+        <div class="dialog-actions"><a class="button button-primary" href="${project.demo}" target="_blank" rel="noreferrer">Open demo &#8599;</a><a class="button button-secondary" href="${project.github}" target="_blank" rel="noreferrer">View GitHub &#8599;</a></div>`;
+      projectDialog.showModal();
+      dialogContent.querySelector(".dialog-close").focus();
+    });
+    dialogContent.addEventListener("click", (event) => {
+      if (event.target.closest(".dialog-close")) projectDialog.close();
+    });
+    projectDialog.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        projectDialog.close();
+      }
+    });
+    projectDialog.addEventListener("click", (event) => {
+      if (event.target === projectDialog) projectDialog.close();
+    });
+
+    let toastTimer;
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      toast.textContent = message;
+      toast.classList.add("is-visible");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("is-visible"), 2800);
+    }
+
+    const emailAddress = "saud.jed.p.ramirez@example.com"; // Replace with your preferred contact email.
+    document.getElementById("copy-email").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(emailAddress);
+        showToast("Email address copied to clipboard.");
+      } catch {
+        const field = document.createElement("textarea");
+        field.value = emailAddress;
+        field.setAttribute("readonly", "");
+        field.style.position = "fixed";
+        field.style.opacity = "0";
+        document.body.append(field);
+        field.select();
+        const copied = document.execCommand("copy");
+        field.remove();
+        showToast(copied ? "Email address copied to clipboard." : emailAddress);
+      }
+    });
+
+    const contactForm = document.getElementById("contact-form");
+    const formStatus = document.getElementById("form-status");
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!contactForm.reportValidity()) return;
+      formStatus.dataset.state = "success";
+      formStatus.textContent = "Thanks! The form is validated. Connect a form service to receive messages.";
+      contactForm.reset();
+    });
+    contactForm.addEventListener("input", () => {
+      formStatus.textContent = "";
+      delete formStatus.dataset.state;
+    });
+
+    document.querySelectorAll(".mobile-nav-menu a").forEach((link) => {
+      link.addEventListener("click", () => { document.getElementById("mobile-nav").open = false; });
+    });
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: .12 });
+      document.querySelectorAll(".reveal").forEach((item) => revealObserver.observe(item));
+    } else {
+      document.querySelectorAll(".reveal").forEach((item) => item.classList.add("is-visible"));
+    }
+  </script>
+</body>
+</html>
