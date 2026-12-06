@@ -271,10 +271,7 @@
     }
     .project-card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--brand) 35%, var(--line)); box-shadow: var(--shadow); }
     .project-card[hidden] { display: none; }
-    .project-image { position: relative; aspect-ratio: 1.72; overflow: hidden; background: var(--brand-soft); }
-    .project-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
-    .project-card:hover .project-image img { transform: scale(1.035); }
-    .project-kind { position: absolute; top: 12px; left: 12px; padding: 5px 8px; border-radius: 4px; background: var(--surface-raised); color: var(--text); font-size: 9px; font-weight: 700; letter-spacing: .04em; }
+    .project-kind { display: inline-block; margin-bottom: 10px; padding: 5px 8px; border-radius: 4px; background: var(--brand-soft); color: var(--brand); font-size: 9px; font-weight: 700; letter-spacing: .04em; }
     .project-content { padding: 17px 17px 16px; }
     .project-title-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
     .project-title-row h3 { margin: 0; font-size: 18px; }
@@ -469,7 +466,6 @@
       .floating-note strong { font-size: 10px; }
       .floating-note small { font-size: 9px; }
       .project-grid { grid-template-columns: 1fr; gap: 13px; }
-      .project-image { aspect-ratio: 1.9; }
       .project-content p { min-height: 0; }
       .filter-list { gap: 6px; }
       .filter-button { padding-inline: 9px; font-size: 10px; }
@@ -691,52 +687,52 @@
     // Replace sample names, descriptions, screenshots, and URLs with your own project details.
     const projects = [
       {
-        title: "C++ Programming Practice", category: "Coursework", year: "Sample", image: "photo-1434030216411-0b793f4b4173",
-        alt: "Notebook ready for programming practice", description: "Sample console-program exercises for C++ fundamentals and practical problem solving.", tags: ["C++", "Programming Fundamentals", "Problem Solving"],
+        title: "C++ Programming Practice", category: "Coursework", year: "Sample",
+        description: "Sample console-program exercises for C++ fundamentals and practical problem solving.", tags: ["C++", "Programming Fundamentals", "Problem Solving"],
         problem: "Practice turning a problem statement into clear steps and a working C++ program.",
         process: "Placeholder: document the algorithm, C++ concepts, test inputs, and improvements used in the solution.",
         outcome: "Placeholder: add what the program does, a link to the code, and the key lesson from completing it.",
-        demo: "https://example.com", github: "https://github.com/"
+        github: "https://github.com/saudjedr8-create/saud-jed-ramirez-Myportfolio"
       },
       {
-        title: "Responsive Student Website", category: "Personal", year: "Sample", image: "photo-1498050108023-c5249f4df085",
-        alt: "Laptop and workspace for a web development project", description: "A sample multi-page site to practice semantic HTML, responsive CSS, and JavaScript interactions.", tags: ["HTML & CSS", "JavaScript", "Responsive Design"],
+        title: "Responsive Student Website", category: "Personal", year: "Sample",
+        description: "A sample multi-page site to practice semantic HTML, responsive CSS, and JavaScript interactions.", tags: ["HTML & CSS", "JavaScript", "Responsive Design"],
         problem: "Create a clear website layout that remains easy to use on both mobile and desktop screens.",
         process: "Placeholder: describe the page structure, responsive layout choices, accessibility checks, and interactive features.",
-        outcome: "Placeholder: add a live link, screenshots, and a summary of what you learned about web development.",
-        demo: "https://example.com", github: "https://github.com/"
+        outcome: "Placeholder: add screenshots and a summary of what you learned about web development.",
+        github: "https://github.com/saudjedr8-create/saud-jed-ramirez-Myportfolio"
       },
       {
-        title: "Student Records Database", category: "Coursework", year: "Sample", image: "photo-1460925895917-afdab827c52f",
-        alt: "A laptop displaying a data dashboard", description: "A sample database project for organizing student records and practicing queries.", tags: ["SQL", "Database Fundamentals", "Data Modeling"],
+        title: "Student Records Database", category: "Coursework", year: "Sample",
+        description: "A sample database project for organizing student records and practicing queries.", tags: ["SQL", "Database Fundamentals", "Data Modeling"],
         problem: "Plan a simple way to store and retrieve student records without duplicating important information.",
         process: "Placeholder: outline the tables, relationships, sample records, and SQL queries used in the database.",
         outcome: "Placeholder: add the schema, example queries, and a note on how the database design could be improved.",
-        demo: "https://example.com", github: "https://github.com/"
+        github: "https://github.com/saudjedr8-create/saud-jed-ramirez-Myportfolio"
       },
       {
-        title: "Simple Inventory Tracker", category: "Coursework", year: "Sample", image: "photo-1542838132-92c53300491e",
-        alt: "Items arranged for a sample inventory tracking project", description: "A sample CRUD application for recording items, quantities, and updates in a database.", tags: ["Databases", "SQL", "CRUD"],
+        title: "Simple Inventory Tracker", category: "Coursework", year: "Sample",
+        description: "A sample CRUD application for recording items, quantities, and updates in a database.", tags: ["Databases", "SQL", "CRUD"],
         problem: "Track item details and quantities in a consistent way that makes updates and lookups straightforward.",
         process: "Placeholder: describe the data fields, create/read/update/delete operations, and validation rules.",
-        outcome: "Placeholder: add a demo, database details, and examples showing how inventory records are managed.",
-        demo: "https://example.com", github: "https://github.com/"
+        outcome: "Placeholder: add database details and examples showing how inventory records are managed.",
+        github: "https://github.com/saudjedr8-create/saud-jed-ramirez-Myportfolio"
       },
       {
-        title: "Problem-Solving Exercise Log", category: "Personal", year: "Sample", image: "photo-1434030216411-0b793f4b4173",
-        alt: "Notebook for tracking programming exercises", description: "A sample log for recording programming challenges, solution approaches, and lessons learned.", tags: ["C++", "Logic", "Problem Solving"],
+        title: "Problem-Solving Exercise Log", category: "Personal", year: "Sample",
+        description: "A sample log for recording programming challenges, solution approaches, and lessons learned.", tags: ["C++", "Logic", "Problem Solving"],
         problem: "Keep practice problems and solution ideas organized so patterns and areas to review are easier to spot.",
         process: "Placeholder: describe how exercises are categorized, solutions are recorded, and mistakes are reviewed.",
         outcome: "Placeholder: add examples of completed exercises and reflections on the approaches that worked.",
-        demo: "https://example.com", github: "https://github.com/"
+        github: "https://github.com/saudjedr8-create/saud-jed-ramirez-Myportfolio"
       },
       {
-        title: "Campus Help Desk Ticket App", category: "Hackathon", year: "Sample", image: "photo-1498050108023-c5249f4df085",
-        alt: "Laptop representing a sample campus IT support app", description: "A sample web app concept for submitting and tracking campus IT support requests.", tags: ["Web Development", "Forms", "Database Basics"],
+        title: "Campus Help Desk Ticket App", category: "Hackathon", year: "Sample",
+        description: "A sample web app concept for submitting and tracking campus IT support requests.", tags: ["Web Development", "Forms", "Database Basics"],
         problem: "Give users a straightforward way to describe a technical issue and check its request status.",
         process: "Placeholder: outline the form fields, ticket data model, status flow, and responsive interface.",
         outcome: "Placeholder: add the finished interface, explain how ticket records are stored, and link to the project.",
-        demo: "https://example.com", github: "https://github.com/"
+        github: "https://github.com/saudjedr8-create/saud-jed-ramirez-Myportfolio"
       }
     ];
 
@@ -788,24 +784,17 @@
       });
     });
 
-    function imageUrl(id, width = 720) {
-      return `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=80`;
-    }
-
     const projectGrid = document.getElementById("project-grid");
     projectGrid.innerHTML = projects.map((project, index) => `
       <article class="project-card reveal" data-category="${project.category}">
-        <div class="project-image">
-          <img src="${imageUrl(project.image)}" alt="${project.alt}" loading="lazy"${index > 2 ? ' decoding="async"' : ""}>
-          <span class="project-kind">${project.category}</span>
-        </div>
         <div class="project-content">
+          <span class="project-kind">${project.category}</span>
           <div class="project-title-row"><h3>${project.title}</h3><span class="project-year">${project.year}</span></div>
           <p>${project.description}</p>
           <div class="tag-list" aria-label="Skills used">${project.tags.map((tag) => `<span class="tag">${tag}</span>`).join("")}</div>
           <div class="project-footer">
             <button class="project-details" type="button" data-project="${index}" aria-label="Read the case study for ${project.title}">Case study <span aria-hidden="true">&#8594;</span></button>
-            <span class="project-links"><a class="project-link" href="${project.demo}" target="_blank" rel="noreferrer" aria-label="Live demo of ${project.title} (placeholder link)">Demo &#8599;</a><a class="project-link" href="${project.github}" target="_blank" rel="noreferrer" aria-label="GitHub repository for ${project.title} (placeholder link)">GitHub &#8599;</a></span>
+            <span class="project-links"><a class="project-link" href="${project.github}" target="_blank" rel="noreferrer" aria-label="GitHub repository for ${project.title}">GitHub &#8599;</a></span>
           </div>
         </div>
       </article>`).join("");
@@ -835,7 +824,7 @@
           <section class="dialog-section"><h3>The outcome</h3><p>${project.outcome}</p></section>
         </div>
         <div class="tag-list" style="margin-top:19px">${project.tags.map((tag) => `<span class="tag">${tag}</span>`).join("")}</div>
-        <div class="dialog-actions"><a class="button button-primary" href="${project.demo}" target="_blank" rel="noreferrer">Open demo &#8599;</a><a class="button button-secondary" href="${project.github}" target="_blank" rel="noreferrer">View GitHub &#8599;</a></div>`;
+        <div class="dialog-actions"><a class="button button-primary" href="${project.github}" target="_blank" rel="noreferrer">View GitHub repository &#8599;</a></div>`;
       projectDialog.showModal();
       dialogContent.querySelector(".dialog-close").focus();
     });
